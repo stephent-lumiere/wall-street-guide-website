@@ -54,4 +54,3 @@ The file `wix-embed.html` is a self-contained, single-file version of the Wall S
 | `index.html` | Original standalone website (reference only) |
 | `styles.css` | Original external stylesheet (reference only) |
 | `script.js` | Original external JS (reference only) |
-| `wix-sections/` | Split-section versions (not currently in use) |
