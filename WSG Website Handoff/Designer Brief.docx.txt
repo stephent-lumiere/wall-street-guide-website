@@ -1,0 +1,105 @@
+WALL STREET GUIDE — WEBSITE DESIGN BRIEF
+=========================================
+
+Hi! This folder contains everything you need to rebuild our landing page in Wix. The reference HTML site shows the structure, copy, and layout we want. Your job is to translate this into a polished, professional Wix page.
+
+
+WHAT'S IN THIS FOLDER
+---------------------
+
+/reference-site/
+  - index.html, styles.css, script.js — Open index.html in a browser to see the full reference site
+
+/assets/logos/
+  - wsg-logo.png — Main horizontal logo
+  - wsg-logo-stacked.png — Stacked/vertical logo (use where appropriate)
+  - stephen-headshot.png — Founder photo (Stephen Turban)
+
+/assets/testimonials/
+  - testimonial-elena.png — WhatsApp screenshot: Ardea Partners, Goldman Sachs & Houlihan Lokey offers
+  - testimonial-sriya.png — WhatsApp screenshot: JPMorgan offer
+  - testimonial-ashley.png — Email screenshot: Bank of America, UBS & JPMorgan offers
+  NOTE: These are real, anonymized student screenshots. They should be displayed as raw images (not recreated) to feel authentic.
+
+
+PAGE STRUCTURE (in order)
+-------------------------
+
+1. NAVIGATION — Fixed top nav with logo, section links, and "Book a Free Session" CTA button
+2. HERO — Headline, subheadline, two buttons (primary: links to Calendly, secondary: scrolls to About)
+3. PRESS BAR — "As Featured In" with Business Insider logo
+4. THE PROBLEM — Two-column layout: left side has headline + rejection rate stats, right side has three problem cards (No Roadmap, No Interview Skills, No Network)
+5. RESULTS — "Our Summer 2026 Offers, So Far" — Grid of 8 firm cards with branded color pills and offer counts
+6. FOUNDER LETTER — Two-column: photo + credentials on left, personal letter on right
+7. HOW IT WORKS — Three pillars (Career Positioning, Interview Mastery, Offers & Beyond) each with bullet points
+8. MENTORS — Grid of 6 mentor cards with initials, tags (Finance/Consulting), and titles
+9. TESTIMONIALS — Two chat screenshots side by side + one email screenshot spanning full width below
+10. GUARANTEE — "Our Promise" section with three features (1-on-1 Mentorship, Job Guarantee, No Expiration Date) + CTA button
+11. FINAL CTA — "Ready to Break In?" with Calendly booking button
+12. FOOTER — Logo, program links, contact info
+
+
+BRAND GUIDELINES
+----------------
+
+Fonts:
+  - Headlines: Playfair Display (serif)
+  - Body text: Inter (sans-serif)
+
+Colors:
+  - Primary navy: #1B2A4A
+  - Dark navy: #0F1B33
+  - Gold accent: #C9A84C
+  - Light gold: #F5E6B8
+  - Cream background: #FAF7F2
+  - White: #FFFFFF
+
+Tone: Premium, trustworthy, ambitious. Think "elite but approachable" — not stuffy or corporate.
+
+
+KEY LINKS
+---------
+
+- Primary CTA (all "Book a Free Strategy Session" buttons): https://calendly.com/luke-taylor-youngfounderslab/wsg-career-strategy-call
+- Business Insider article: https://www.businessinsider.com/mckinsey-interview-case-study-ai-test-bcg-2026-1
+- Contact email: stephenturban@gmail.com
+- Website: https://www.wallstreetguide.net
+
+
+WHAT WE NEED THE DESIGNER TO DO
+--------------------------------
+
+1. REBUILD IN WIX
+   - Recreate this page structure and copy in Wix
+   - Use the reference HTML site as the definitive guide for layout, copy, and section order
+   - All copy is final — do not rewrite any text
+
+2. ELEVATE THE DESIGN
+   - The reference site is functional but basic. We want the Wix version to feel more premium and polished.
+   - Add real company logos to the Results section (Goldman Sachs, JPMorgan, Rothschild, Citi, Ardea Partners, PwC, Bank of America, UBS) — currently we only have styled text
+   - The hero section could use a background image or subtle visual treatment (finance-themed, dark/navy)
+   - Add smooth scroll animations and hover effects
+   - The mentor cards currently use placeholder initials — if we provide headshots later, the design should accommodate photos
+
+3. TESTIMONIALS — KEEP RAW
+   - The three testimonial screenshots (in /assets/testimonials/) must be displayed as-is
+   - Do NOT recreate these as styled text. The raw screenshot look is intentional — it feels authentic.
+   - Two chat screenshots side-by-side, email screenshot full-width below
+
+4. MOBILE RESPONSIVE
+   - Must look great on mobile. Most of our traffic is students on phones.
+   - Nav should collapse to a hamburger menu
+   - All grids should stack to single column on mobile
+
+5. ADDITIONAL PAGES (future, not in this handoff)
+   - We may later need: About page, Blog, FAQ
+   - For now, just the single landing page
+
+6. SEO BASICS
+   - Page title: "Wall Street Guide — Break Into Finance & Consulting"
+   - Meta description: "Elite career coaching for ambitious students breaking into Goldman Sachs, JPMorgan, McKinsey, and more. Founded by McKinsey & Bridgewater alums."
+
+
+QUESTIONS?
+----------
+Reach out to Stephen at stephenturban@gmail.com

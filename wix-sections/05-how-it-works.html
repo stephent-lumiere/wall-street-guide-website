@@ -1,0 +1,145 @@
+<!-- Wix HTML Embed: How It Works Section — Suggested embed height: ~700px -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* ===== SHARED BASE ===== */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        :root {
+            --navy: #1B2A4A;
+            --navy-deep: #0F1A2E;
+            --navy-light: #2A3F6A;
+            --gold: #C9A84C;
+            --gold-light: #E8D9A0;
+            --cream: #FAFAF7;
+            --white: #FFFFFF;
+            --gray-50: #F8F9FA;
+            --gray-100: #F0F1F3;
+            --gray-200: #E2E4E8;
+            --gray-400: #9CA3AF;
+            --gray-600: #6B7280;
+            --gray-800: #374151;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-body); color: var(--gray-800); line-height: 1.6; background: var(--navy-deep); -webkit-font-smoothing: antialiased; margin: 0; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .section-tag { display: inline-block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+        .section-sub { font-size: 1.15rem; color: var(--gray-600); max-width: 640px; margin: 0 auto 48px; line-height: 1.7; }
+
+        /* ===== HOW IT WORKS ===== */
+        .what-we-do {
+            padding: 100px 0;
+            background: var(--navy-deep);
+            color: var(--white);
+            text-align: center;
+        }
+        .what-we-do .section-tag { color: var(--gold); }
+        .what-we-do h2 {
+            font-family: var(--font-display);
+            font-size: 2.4rem;
+            margin-bottom: 16px;
+        }
+        .what-we-do .section-sub { color: rgba(255, 255, 255, 0.6); }
+        .pillars {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            text-align: left;
+        }
+        .pillar {
+            padding: 40px 32px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.25s ease;
+        }
+        .pillar:hover {
+            background: rgba(255, 255, 255, 0.07);
+            border-color: rgba(201, 168, 76, 0.3);
+        }
+        .pillar-number {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 16px;
+            opacity: 0.6;
+        }
+        .pillar h3 {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+        }
+        .pillar ul { display: flex; flex-direction: column; gap: 12px; }
+        .pillar li {
+            font-size: 0.92rem;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.5;
+            padding-left: 20px;
+            position: relative;
+        }
+        .pillar li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--gold);
+        }
+
+        /* ===== MOBILE ===== */
+        @media (max-width: 1024px) {
+            .pillars { grid-template-columns: 1fr; gap: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="what-we-do">
+        <div class="container">
+            <span class="section-tag">How It Works</span>
+            <h2>From First Application<br>to Signed Offer</h2>
+            <p class="section-sub">We pair you with a dedicated mentor at your target firm and coach you through every step of the recruiting process.</p>
+
+            <div class="pillars">
+                <div class="pillar">
+                    <div class="pillar-number">01</div>
+                    <h3>Career Positioning</h3>
+                    <ul>
+                        <li>Target firm strategy for consulting and IB roles</li>
+                        <li>Resume &amp; LinkedIn overhaul optimized for recruiters</li>
+                        <li>Early applications to secure interviews before peak recruiting</li>
+                    </ul>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-number">02</div>
+                    <h3>Interview Mastery</h3>
+                    <ul>
+                        <li>Mock interviews: consulting cases and IB technicals</li>
+                        <li>Real questions from firm-specific interview formats</li>
+                        <li>Structured preparation with industry professionals</li>
+                    </ul>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-number">03</div>
+                    <h3>Offers &amp; Beyond</h3>
+                    <ul>
+                        <li>Final-round coaching with company employees &amp; alumni</li>
+                        <li>Multiple offer strategy to choose the best career path</li>
+                        <li>Job guarantee: we coach you until you land an offer</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

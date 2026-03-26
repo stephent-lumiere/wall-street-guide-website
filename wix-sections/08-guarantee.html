@@ -1,0 +1,140 @@
+<!-- Wix HTML Embed: Guarantee / Our Promise Section — Suggested embed height: ~700px -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* ===== SHARED BASE ===== */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        :root {
+            --navy: #1B2A4A;
+            --navy-deep: #0F1A2E;
+            --navy-light: #2A3F6A;
+            --gold: #C9A84C;
+            --gold-light: #E8D9A0;
+            --cream: #FAFAF7;
+            --white: #FFFFFF;
+            --gray-50: #F8F9FA;
+            --gray-100: #F0F1F3;
+            --gray-200: #E2E4E8;
+            --gray-400: #9CA3AF;
+            --gray-600: #6B7280;
+            --gray-800: #374151;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-body); color: var(--gray-800); line-height: 1.6; background: var(--cream); -webkit-font-smoothing: antialiased; margin: 0; }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .section-tag { display: inline-block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; padding: 14px 32px; border-radius: 6px; font-size: 0.95rem; font-weight: 600; font-family: var(--font-body); transition: all 0.25s ease; cursor: pointer; border: none; }
+        .btn-primary { background: var(--navy); color: var(--white); }
+        .btn-primary:hover { background: var(--navy-light); transform: translateY(-1px); box-shadow: 0 4px 20px rgba(27, 42, 74, 0.3); }
+
+        /* ===== PROGRAM HIGHLIGHT / GUARANTEE ===== */
+        .program-highlight { padding: 100px 0; background: var(--cream); }
+        .program-highlight-content { max-width: 720px; margin: 0 auto; text-align: center; }
+        .program-highlight h2 {
+            font-family: var(--font-display);
+            font-size: 2.2rem;
+            color: var(--navy);
+            line-height: 1.25;
+            margin-bottom: 20px;
+        }
+        .program-highlight-desc {
+            font-size: 1.1rem;
+            color: var(--gray-600);
+            line-height: 1.7;
+            margin-bottom: 48px;
+        }
+        .guarantee-features {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+        .guarantee-feature {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            padding: 24px 28px;
+            background: var(--white);
+            border-radius: 12px;
+            border: 1px solid var(--gray-200);
+            transition: all 0.25s ease;
+        }
+        .guarantee-feature:hover {
+            border-color: var(--navy);
+            box-shadow: 0 4px 20px rgba(27, 42, 74, 0.08);
+        }
+        .guarantee-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            background: rgba(27, 42, 74, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--navy);
+        }
+        .guarantee-feature strong {
+            display: block;
+            font-size: 1rem;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+        .guarantee-feature p {
+            font-size: 0.92rem;
+            color: var(--gray-600);
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="program-highlight">
+        <div class="container">
+            <div class="program-highlight-content">
+                <span class="section-tag">Our Promise</span>
+                <h2>We Stay With You Until You Land the Offer. Guaranteed.</h2>
+                <p class="program-highlight-desc">No courses. No group webinars. You get a dedicated mentor from your target firm, a personalized strategy, and ongoing coaching until you have an offer in hand.</p>
+                <div class="guarantee-features">
+                    <div class="guarantee-feature">
+                        <div class="guarantee-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                        </div>
+                        <div>
+                            <strong>1-on-1 Mentorship</strong>
+                            <p>Paired with a mentor at your target firm — not a group class</p>
+                        </div>
+                    </div>
+                    <div class="guarantee-feature">
+                        <div class="guarantee-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                        </div>
+                        <div>
+                            <strong>Job Guarantee</strong>
+                            <p>We coach you until you land an offer — if you follow the plan and don't get a job, we keep going for free</p>
+                        </div>
+                    </div>
+                    <div class="guarantee-feature">
+                        <div class="guarantee-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <strong>No Expiration Date</strong>
+                            <p>Whether it takes 6 months or 2 years, we're with you every step of the way</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://calendly.com/luke-taylor-youngfounderslab/wsg-career-strategy-call" class="btn btn-primary" target="_blank" rel="noopener">Book a Free Strategy Session</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
