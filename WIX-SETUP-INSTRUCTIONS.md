@@ -2,12 +2,12 @@
 
 ## What This Is
 
-The file `wix-embed.html` is a self-contained, single-file version of the Wall Street Guide landing page. It includes all HTML, CSS, and JavaScript inline — no external files needed. You paste it into a Wix HTML embed block, and it renders the full page inside your Wix site.
+The file `wix-embed-homepage.html` is a self-contained, single-file version of the Wall Street Guide landing page. It includes all HTML, CSS, and JavaScript inline — no external files needed. You paste it into a Wix HTML embed block, and it renders the full page inside your Wix site.
 
 ## How to Add It to Wix
 
 ### Step 1: Copy the Code
-1. Open `wix-embed.html` in VS Code (or any text editor)
+1. Open `wix-embed-homepage.html` in VS Code (or any text editor)
 2. Select all the code: `Cmd+A`
 3. Copy it: `Cmd+C`
 
@@ -34,7 +34,7 @@ The file `wix-embed.html` is a self-contained, single-file version of the Wall S
 
 ## How to Make Updates
 
-1. Edit `wix-embed.html` locally (in VS Code or via Claude Code)
+1. Edit `wix-embed-homepage.html` locally (in VS Code or via Claude Code)
 2. Use Live Server in VS Code to preview changes in your browser
 3. Once happy, repeat the copy-paste process above (Steps 1-3) — paste the updated code into the same Wix embed block
 4. Click **Update** and preview your site
@@ -50,7 +50,8 @@ The file `wix-embed.html` is a self-contained, single-file version of the Wall S
 
 | File | Purpose |
 |------|---------|
-| `wix-embed.html` | **The main file** — paste this into Wix |
+| `wix-embed-homepage.html` | **Homepage** — paste into Wix homepage embed |
+| `wix-embed-scholarship.html` | **Scholarship page** — paste into Wix scholarship page embed |
 | `index.html` | Original standalone website (reference only) |
 | `styles.css` | Original external stylesheet (reference only) |
 | `script.js` | Original external JS (reference only) |
